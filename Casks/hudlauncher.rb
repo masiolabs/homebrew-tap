@@ -1,6 +1,6 @@
 cask "hudlauncher" do
-  version "1.7.0"
-  sha256 "0c0c14051a79f9beddba0b85bd6aa2ff5b840cd7cfebcb19bc32964ebb444812"
+  version "1.8.0"
+  sha256 "1a834355a454ce25098fe8e6ff6f7d15c3b11d0a02dc350bb17f6ee531c3905a"
 
   url "https://github.com/masiolabs/hudlauncher/releases/download/v#{version}/HUDLauncher.dmg"
   name "HUD Launcher"
