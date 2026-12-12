@@ -5,7 +5,7 @@ cask "hudlauncher" do
   url "https://github.com/masiolabs/hudlauncher/releases/download/v#{version}/HUDLauncher.dmg"
   name "HUD Launcher"
   desc "Menu-bar launcher with a cheat sheet of your key bindings"
-  homepage "https://github.com/masiolabs/hudlauncher"
+  homepage "https://hudlauncher.masiolabs.com/"
 
   livecheck do
     url :url
